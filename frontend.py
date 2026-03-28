@@ -2,7 +2,7 @@
 import requests
 from requests.exceptions import ConnectionError, Timeout, RequestException
 
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "http://13.53.175.132:8000/predict"
 
 st.title("Insurance Premium Category Predictor")
 st.markdown("Enter your details below:")
